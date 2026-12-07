@@ -75,7 +75,7 @@ services:
     <<: *hardening
     profiles: [tunnel]
     # Pinned by exact tag and digest; Dependabot (docker-compose) bumps both.
-    image: cloudflare/cloudflared:2026.10.7@sha256:4955524aeaa379e154023d5a027c250f7b35041a2e7e950cf13f144bc9b9c5ba
+    image: cloudflare/cloudflared:2026.12.0@sha256:cfe98613e211b393c5dd7dfd7adc4d302a16d87d7601b5f193edf343cc1e0254
     # A remotely-managed tunnel: its public hostname (-> http://hallway:8787) is
     # set in the Cloudflare dashboard; the token is all this side needs. Only
     # TUNNEL_TOKEN is passed in, not Hallway's .env.
